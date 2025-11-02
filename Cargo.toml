@@ -1,0 +1,18 @@
+[package]
+name = "wasm-sdk-core-py"
+version = "0.1.0"
+edition = "2021"
+authors = ["WASM-SDK Team"]
+description = "Python bindings for WASM SDK Core using pyo3 and Boa"
+license = "MIT"
+
+[lib]
+name = "wasm_sdk_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module"] }
+anyhow = "1.0"
+
+[build-dependencies]
+pyo3-build-config = "0.22"
